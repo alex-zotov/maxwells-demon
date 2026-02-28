@@ -1,0 +1,11 @@
+[project]
+name = "maxwells-demon"
+version = "0.1.0"
+description = "maxwells-demon"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.0",
+    "pyqt5>=5.15.11",
+]
